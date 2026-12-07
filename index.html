@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+
+    <style>
+        .completed{
+
+            text-decoration: line-through;
+            color: rgb(57, 73, 73);
+
+        }
+    </style>
+</head>
+<body>
+
+    <form id="task-form" action="#">
+
+        <h1>Add Todo</h1>
+
+        <p id="todo-stats">Total: 0 Pending: 0 Completed: 0</p>
+
+        <input id="task-input" type="text" required>
+        <button id="add-btn">Add</button>
+
+        <ul id="task-list">
+
+        </ul>
+
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
